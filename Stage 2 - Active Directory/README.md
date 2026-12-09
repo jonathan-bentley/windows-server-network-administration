@@ -27,9 +27,7 @@ Building upon the Azure infrastructure deployed in Stage 1, the Windows Server 2
 Organizational Units (OUs) were created to separate administrators, employees, and client computers. PowerShell automation was used to provision 20 employee accounts, demonstrating an efficient approach to bulk user account creation.
 
 The Windows 11 client workstation (AZ-CLIENT01) was joined to the domain, and employee authentication, domain connectivity, and DNS functionality were verified.
-[↑ Back to Top](#top)
 
----
 
 ### Project Objectives
 
@@ -52,6 +50,9 @@ Recreated demonstrations are identified throughout the project.
 
 The completed Active Directory environment provides the foundation for Stage 3, which focuses on account security and Group Policy.
 
+[↑ Back to Top](#top)
+
+---
 ## 2. Environment Configuration
 
 | Component | Configuration |
@@ -982,12 +983,86 @@ The completed Active Directory environment provides a functional foundation for 
 
 ## 5. Final Results
 
-The Active Directory implementation established centralized identity and computer management for the simulated A&J Market environment.
+The second stage of the A&J Market IT Infrastructure Lab successfully established a centralized Active Directory environment using Windows Server 2025 and Microsoft Azure.
 
-The lab demonstrated the ability to install and configure Active Directory Domain Services, deploy a domain controller, organize directory objects, automate user provisioning with PowerShell, join Windows computers to a domain, and verify employee authentication.
+The completed implementation provides a functional foundation for centralized identity management, employee authentication, workstation administration, and future enterprise security configurations.
 
-The environment was then used for additional labs involving account lockout policies, account administration, DNS, and network file permissions.
+### Implementation Summary
 
-[↑ Back to Top](#top)
+| Implementation Task | Result |
+| --- | --- |
+| Active Directory Domain Services Installation | Successful |
+| Domain Controller Promotion | Successful |
+| Active Directory Forest Creation | Successful |
+| DNS Configuration | Verified |
+| Organizational Unit Creation | 3 OUs Created |
+| Dedicated Domain Administrator Account | Created and Verified |
+| Automated Employee Account Creation | 20 Accounts Created |
+| Windows 11 Client Domain Join | Successful |
+| Computer Secure Channel Verification | Passed |
+| Employee Domain Authentication | Successful |
+| Employee Security Group Verification | Passed |
+| Domain Controller Discovery | Passed |
+| DNS SRV Record Verification | Passed |
+
+### Final Environment Configuration
+
+| Component | Final Configuration |
+| --- | --- |
+| Active Directory Domain | `corp.ajmarket.test` |
+| NetBIOS Domain Name | `CORP` |
+| Domain Controller | `AZ-DC01` |
+| Domain Controller IP | `10.0.0.4` |
+| Client Workstation | `AZ-CLIENT01` |
+| Client Workstation IP | `10.0.0.5` |
+| Domain Functional Level | Windows Server 2025 |
+| Forest Functional Level | Windows Server 2025 |
+| Organizational Units | `_ADMINS`, `_CLIENTS`, `_EMPLOYEES` |
+| Dedicated Domain Administrator | `john_admin` |
+| Employee Accounts | 20 |
+| Test Employee Account | `qip.tese` |
+
+### Technical Skills Demonstrated
+
+- Windows Server 2025 administration
+- Active Directory Domain Services deployment
+- Domain controller configuration
+- Active Directory forest and domain management
+- Organizational Unit administration
+- User account provisioning
+- Administrative privilege management
+- PowerShell scripting and automation
+- Windows 11 domain integration
+- Remote Desktop administration
+- Domain authentication verification
+- Security group membership analysis
+- Computer trust relationship verification
+- DNS service record validation
+- Command-line troubleshooting
+- Technical documentation
+
+### Key Takeaways
+
+This project demonstrates how Active Directory can be used to centrally manage users, computers, authentication, and administrative access within a simulated business environment.
+
+PowerShell automation reduced the manual effort required to provision multiple employee accounts, while independent command-line verification provided additional confirmation of the completed configuration.
+
+The implementation also reinforced the importance of DNS in Active Directory environments, proper organizational structure, administrative account separation, and secure workstation domain membership.
+
+### Next Steps
+
+The completed Active Directory infrastructure provides the foundation for subsequent lab implementations involving:
+
+- Group Policy administration
+- Account lockout and password policies
+- Employee account management
+- Security group administration
+- DNS configuration and troubleshooting
+- Network file sharing and access permissions
+- Role-based access control
+
+These implementations will continue to simulate common enterprise IT administration and technical support responsibilities within the A&J Market business environment.
 
 ---
+
+[↑ Back to Top](#top)
